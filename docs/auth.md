@@ -468,6 +468,10 @@ export class UserComponent implements OnDestroy {
 }
 ```
 
+## Route Guards
+
+Protect Angular routes with `@angular/fire/auth-guard`, prebuilt RxJS pipes (`loggedIn`, `redirectUnauthorizedTo`, `hasCustomClaim`, and others), or a functional `CanActivateFn` / `CanMatchFn` guard. See [Authentication Route Guards](./auth-guard.md).
+
 ## Connecting the emulator suite
 
 ```ts

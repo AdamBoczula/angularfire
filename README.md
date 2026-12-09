@@ -80,6 +80,10 @@ The converter is what gives the read its type. `collection()` alone returns an u
 
 [Testing](docs/testing.md) - Unit test components and services that use AngularFire, with Vitest, Jest, or Karma.
 
+[Version compatibility](docs/compatibility.md) - Supported Angular, Firebase JS SDK, TypeScript, RxJS, and Firebase CLI versions for each AngularFire release.
+
+[Authentication route guards](docs/auth-guard.md) - Protect Angular routes with `@angular/fire/auth-guard` or functional guards.
+
 [Contributing](CONTRIBUTING.md)
 
 [Stackblitz Template](https://stackblitz.com/edit/angular-fire-start) - A runnable AngularFire example. Add your own Firebase configuration to connect it to your project.
